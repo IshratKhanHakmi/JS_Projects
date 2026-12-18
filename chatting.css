@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  padding: 2rem;
+}
+.container {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: flex-end;
+
+  width: 70vw;
+  height: 100vh;
+  box-shadow: 0 3px 12px black;
+  padding: 0.5rem 1em;
+  background-color: #dad7cd;
+}
+.chatbox {
+  flex: 1;
+  width: 80%;
+  min-height: 0;
+  overflow-y: auto;
+
+  margin: 0.5rem;
+  /* border: 2px solid green; */
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+  gap: 0.2rem;
+  box-sizing: border-box;
+}
+.msg {
+  position: relative;
+  background: #073e11;
+  padding: 10px 12px;
+  border-radius: 8px 0 8px 8px;
+  margin-right: 1rem;
+  color: #ccc;
+  line-height: 1.6rem;
+  font-size: 1.4rem;
+  font-weight: 300;
+  font-family: "Noto Nastaliq Urdu";
+  box-sizing: border-box;
+}
+
+.msg::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -12px;
+
+  border-top: 13px solid #073e11;
+  border-right: 13px solid transparent;
+}
+
+.input_area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+
+  width: 100%;
+  background-color: #fff;
+  margin-top: 2px;
+  padding: 0.2rem 2rem;
+
+  border-radius: 3rem;
+  box-sizing: border-box;
+  box-shadow: 0 5px 10px black;
+  overflow: hidden;
+}
+textarea {
+  flex: 1; /* takes all remaining space */
+  resize: none;
+  outline: none;
+  border: none;
+  font-size: 1.2rem;
+  font-weight: 300;
+  font-family: "Noto Nastaliq Urdu";
+  box-sizing: border-box;
+}
+button {
+  height: 3rem;
+  width: 3rem;
+  border: none;
+  outline: none;
+  /* border-radius: 50%; */
+  font-size: 1.6rem;
+  color: red;
+  background-color: transparent;
+  margin-right: 0.5rem;
+}
+button:hover {
+  transform: scale(1.09);
+  text-shadow: 0 0 5px purple;
+}

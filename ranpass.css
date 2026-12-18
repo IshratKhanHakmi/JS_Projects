@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Courier New", Courier, monospace;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100dvh;
+  overflow-x: hidden;
+}
+.container {
+  border: 2px solid black;
+  padding: 1rem;
+  border-radius: 1rem;
+  background-color: rgb(129, 27, 61);
+  color: #fff;
+}
+
+.pass {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  margin: 1.5rem 0;
+  font-size: 1.2rem;
+}
+.value {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  border: 2px solid black;
+  border-radius: 0.7rem;
+  height: 2.5rem;
+  padding: 0 8px;
+}
+input {
+  width: 90%;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-shadow: 1px 3px 3px green;
+  color: #fff;
+  background-color: transparent;
+  padding: 2px 0.5rem;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+}
+
+#generate {
+  padding: 0.5rem;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background-color: green;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.alert {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  color: #fff;
+  font-weight: 600;
+  background-color: rgb(20, 109, 20);
+  padding: 1rem;
+  border-radius: 8px;
+  transition: all 0.5s ease-in-out;
+}
+.active {
+  right: -20rem;
+}
